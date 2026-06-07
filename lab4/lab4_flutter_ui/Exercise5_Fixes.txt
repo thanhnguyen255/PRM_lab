@@ -1,0 +1,5 @@
+Exercise 5 Fixes
+1. ListView inside Column fixed using SizedBox/Expanded.
+2. Overflow fixed using SingleChildScrollView.
+3. State update fixed using setState().
+4. DatePicker called using valid BuildContext from widget tree.
